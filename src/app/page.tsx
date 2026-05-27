@@ -75,11 +75,11 @@ export default function LandingPage() {
       description="Step into a world of elegance and indulge in our exquisite teas, delectable pastries, and savory delights. Perfect for a memorable afternoon."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/breakfast-composition_23-2148104748.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/breakfast-composition_23-2148104748.jpg?_wi=1",
           imageAlt: "Elegant tea room interior with classic decor",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cake-cake-with-berries-citrus-fruits-cupcake-lace-doily-cup-tea_140725-123285.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cake-cake-with-berries-citrus-fruits-cupcake-lace-doily-cup-tea_140725-123285.jpg?_wi=1",
           imageAlt: "Assorted delicate pastries and finger sandwiches",
         },
         {
@@ -241,7 +241,7 @@ export default function LandingPage() {
               imageAlt: "Slice of vegan chocolate cake",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/breakfast-composition_23-2148104748.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/breakfast-composition_23-2148104748.jpg?_wi=2",
           imageAlt: "steaming cup of Earl Grey tea",
         },
         {
@@ -258,7 +258,7 @@ export default function LandingPage() {
               imageAlt: "Savory quiche slice",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cake-cake-with-berries-citrus-fruits-cupcake-lace-doily-cup-tea_140725-123285.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-close-up-view-cake-cake-with-berries-citrus-fruits-cupcake-lace-doily-cup-tea_140725-123285.jpg?_wi=2",
           imageAlt: "steaming cup of Earl Grey tea",
         },
       ]}
